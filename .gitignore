@@ -30,7 +30,6 @@ build/
 !**/src/test/**/build/
 
 ### VS Code ###
-.vscode/
 
 ### My SQL Host Data ###
 my-sql-data
@@ -40,3 +39,5 @@ mongo-data
 /postgres-inventory/
 /postgres-order/
 /grafana/
+config.bat
+node_modules
